@@ -1,0 +1,1125 @@
+/* ===========================
+   TravelVerse CSS Part 1
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(-45deg,#0077ff,#00c853,#ff3d3d,#0099ff);
+background-size:400% 400%;
+animation:bgMove 15s infinite alternate;
+color:white;
+overflow-x:hidden;
+}
+
+@keyframes bgMove{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#00e676;
+border-radius:20px;
+}
+
+/* NAVBAR */
+
+nav{
+position:sticky;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(0,0,0,.35);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+nav h1{
+font-size:30px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+#themeBtn{
+padding:10px 16px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+background:#fff;
+font-size:18px;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h2{
+font-size:60px;
+margin-bottom:20px;
+text-shadow:0 0 15px cyan;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+margin:auto;
+}
+
+.mainBtn{
+margin-top:35px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:40px;
+background:#ff3d3d;
+color:white;
+cursor:pointer;
+transition:.4s;
+}
+
+.mainBtn:hover{
+transform:scale(1.1);
+background:#00c853;
+}
+
+/* LOGIN */
+
+.loginPage{
+display:flex;
+justify-content:center;
+padding:60px 20px;
+}
+
+.formBox{
+width:420px;
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(12px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+.buttons{
+display:flex;
+margin-bottom:20px;
+}
+
+.buttons button{
+flex:1;
+padding:12px;
+border:none;
+background:#0099ff;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+.buttons button:hover{
+background:#00c853;
+}
+
+.formBox input{
+width:100%;
+padding:14px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+font-size:16px;
+}
+
+.formBox button{
+padding:12px 20px;
+border:none;
+border-radius:30px;
+background:#ff3d3d;
+color:white;
+cursor:pointer;
+margin-top:10px;
+}
+
+.formBox button:hover{
+background:#00c853;
+}
+
+/* SEARCH */
+
+.search{
+text-align:center;
+padding:60px 20px;
+}
+
+.search input{
+width:70%;
+max-width:700px;
+padding:15px;
+border:none;
+border-radius:40px;
+font-size:18px;
+}
+
+/* TITLES */
+
+.title{
+text-align:center;
+font-size:40px;
+margin:50px 0 30px;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+padding:30px 8%;
+}
+
+.card{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:25px;
+text-align:center;
+transition:.4s;
+box-shadow:0 0 15px rgba(0,0,0,.25);
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 0 25px cyan;
+}
+
+.card h2{
+margin-bottom:15px;
+}
+
+.card p{
+margin:8px 0;
+}
+
+.card button{
+margin-top:15px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#00c853;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+.card button:hover{
+background:#ff3d3d;
+}
+
+/* FLOATING EMOJIS */
+
+.floating span{
+position:fixed;
+font-size:34px;
+animation:float 18s linear infinite;
+opacity:.8;
+pointer-events:none;
+}
+
+.floating span:nth-child(1){left:5%;animation-delay:0s;}
+.floating span:nth-child(2){left:15%;animation-delay:3s;}
+.floating span:nth-child(3){left:28%;animation-delay:6s;}
+.floating span:nth-child(4){left:40%;animation-delay:2s;}
+.floating span:nth-child(5){left:52%;animation-delay:7s;}
+.floating span:nth-child(6){left:65%;animation-delay:4s;}
+.floating span:nth-child(7){left:75%;animation-delay:8s;}
+.floating span:nth-child(8){left:86%;animation-delay:1s;}
+.floating span:nth-child(9){left:12%;animation-delay:5s;}
+.floating span:nth-child(10){left:35%;animation-delay:9s;}
+.floating span:nth-child(11){left:60%;animation-delay:11s;}
+.floating span:nth-child(12){left:90%;animation-delay:13s;}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) rotate(0deg);
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+}
+}
+/* ===========================
+   TravelVerse CSS Part 2
+=========================== */
+
+/* Sections */
+
+section{
+    padding:70px 8%;
+}
+
+/* Hotel Sort */
+
+#hotelSort{
+    display:block;
+    margin:0 auto 40px;
+    padding:12px 20px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    background:#fff;
+    cursor:pointer;
+}
+
+/* Cart */
+
+.cartBox{
+    max-width:700px;
+    margin:auto;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+.cartBox h2,
+.cartBox h3{
+    margin:15px 0;
+}
+
+#cartItems{
+    margin:20px 0;
+    padding-left:20px;
+}
+
+#cartItems li{
+    margin:10px 0;
+}
+
+.cartButtons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.cartButtons button{
+    padding:14px 28px;
+    border:none;
+    border-radius:35px;
+    cursor:pointer;
+    color:#fff;
+    font-weight:bold;
+    transition:.3s;
+}
+
+#checkoutBtn{
+    background:#00c853;
+}
+
+#clearCart{
+    background:#ff3d3d;
+}
+
+.cartButtons button:hover{
+    transform:scale(1.08);
+}
+
+/* Newsletter */
+
+#newsletter{
+    text-align:center;
+}
+
+#newsletter p{
+    margin:20px 0;
+}
+
+#newsletter input{
+    width:60%;
+    max-width:500px;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    margin:15px;
+}
+
+#newsletter button{
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:#0077ff;
+    color:#fff;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#newsletter button:hover{
+    background:#00c853;
+}
+
+/* Social */
+
+.social{
+    text-align:center;
+}
+
+.socialIcons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:25px;
+}
+
+.socialIcons a{
+    text-decoration:none;
+    color:#fff;
+    padding:12px 20px;
+    background:rgba(255,255,255,.15);
+    border-radius:30px;
+    transition:.3s;
+}
+
+.socialIcons a:hover{
+    background:#ff3d3d;
+    transform:translateY(-5px);
+}
+
+/* Popup */
+
+.popup{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.75);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.popupContent{
+    width:90%;
+    max-width:450px;
+    background:#fff;
+    color:#222;
+    text-align:center;
+    padding:35px;
+    border-radius:25px;
+    animation:pop .4s ease;
+}
+
+.popupContent button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#00c853;
+    color:#fff;
+    cursor:pointer;
+}
+
+@keyframes pop{
+    from{
+        transform:scale(.5);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+/* Back To Top */
+
+#topBtn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:#0077ff;
+    color:#fff;
+    font-size:22px;
+    cursor:pointer;
+    display:none;
+    transition:.3s;
+}
+
+#topBtn:hover{
+    transform:translateY(-6px) rotate(-15deg);
+    background:#ff3d3d;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:40px 20px;
+    background:rgba(0,0,0,.4);
+    margin-top:60px;
+}
+
+footer h1{
+    margin-bottom:15px;
+}
+
+footer p{
+    margin:8px 0;
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#101820;
+    animation:none;
+}
+
+.dark nav{
+    background:#000;
+}
+
+.dark .card,
+.dark .formBox,
+.dark .cartBox{
+    background:rgba(255,255,255,.08);
+}
+
+.dark input,
+.dark select{
+    background:#222;
+    color:#fff;
+}
+
+.dark footer{
+    background:#000;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero h2{
+    font-size:40px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.search input,
+#newsletter input{
+    width:95%;
+}
+
+.title{
+    font-size:30px;
+}
+
+.cards{
+    padding:20px;
+}
+
+.cartButtons{
+    flex-direction:column;
+}
+
+}
+/* ===========================
+   TravelVerse CSS Part 3
+=========================== */
+
+/* Buttons */
+
+button{
+transition:.35s;
+font-weight:bold;
+}
+
+button:hover{
+transform:translateY(-4px) scale(1.05);
+box-shadow:0 0 20px cyan;
+}
+
+button:active{
+transform:scale(.95);
+}
+
+/* Card Glow */
+
+.card{
+border:2px solid rgba(255,255,255,.15);
+overflow:hidden;
+position:relative;
+}
+
+.card::before{
+content:"";
+position:absolute;
+top:-100%;
+left:-100%;
+width:220%;
+height:220%;
+background:linear-gradient(
+45deg,
+transparent,
+rgba(255,255,255,.3),
+transparent
+);
+transform:rotate(20deg);
+transition:.8s;
+}
+
+.card:hover::before{
+top:100%;
+left:100%;
+}
+
+.card:hover{
+border-color:#00e676;
+}
+
+/* Floating Clouds */
+
+body::before,
+body::after{
+content:"☁️";
+position:fixed;
+font-size:60px;
+opacity:.18;
+animation:cloud 45s linear infinite;
+pointer-events:none;
+z-index:-1;
+}
+
+body::before{
+top:90px;
+left:-100px;
+}
+
+body::after{
+top:260px;
+animation-duration:60s;
+font-size:75px;
+}
+
+@keyframes cloud{
+
+0%{
+transform:translateX(-150px);
+}
+
+100%{
+transform:translateX(calc(100vw + 300px));
+}
+
+}
+
+/* Flying Airplane */
+
+.hero::after{
+
+content:"✈️";
+
+position:absolute;
+
+font-size:42px;
+
+top:40px;
+
+left:-80px;
+
+animation:plane 18s linear infinite;
+
+}
+
+.hero{
+position:relative;
+overflow:hidden;
+}
+
+@keyframes plane{
+
+0%{
+transform:translateX(0) rotate(8deg);
+}
+
+100%{
+transform:translateX(calc(100vw + 120px)) rotate(8deg);
+}
+
+}
+
+/* Twinkling Stars */
+
+.hero::before{
+
+content:"✨ ✨ ⭐ ✨ ⭐ ✨";
+
+position:absolute;
+
+top:15px;
+
+right:20px;
+
+font-size:24px;
+
+animation:twinkle 2.5s infinite alternate;
+
+}
+
+@keyframes twinkle{
+
+0%{
+opacity:.3;
+transform:scale(.8);
+}
+
+100%{
+opacity:1;
+transform:scale(1.15);
+}
+
+}
+
+/* Title Animation */
+
+.title,
+.hero h2{
+
+animation:fadeUp 1.2s;
+
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Floating Animation */
+
+.card:nth-child(even){
+
+animation:floatCard 5s ease-in-out infinite;
+
+}
+
+.card:nth-child(odd){
+
+animation:floatCard 6s ease-in-out infinite;
+
+}
+
+@keyframes floatCard{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-8px);
+}
+
+}
+
+/* Inputs */
+
+input:focus,
+select:focus{
+
+outline:none;
+
+box-shadow:0 0 18px cyan;
+
+transform:scale(1.02);
+
+}
+
+/* Navbar Glow */
+
+nav{
+
+box-shadow:0 4px 20px rgba(0,255,255,.25);
+
+}
+
+/* Hero Button */
+
+.mainBtn{
+
+animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+0%{
+box-shadow:0 0 0 rgba(255,255,255,0);
+}
+
+50%{
+box-shadow:0 0 25px #00e676;
+}
+
+100%{
+box-shadow:0 0 0 rgba(255,255,255,0);
+}
+
+}
+
+/* Section Fade */
+
+section{
+
+animation:appear 1s;
+
+}
+
+@keyframes appear{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* Footer Glow */
+
+footer{
+
+box-shadow:0 -5px 25px rgba(0,255,255,.25);
+
+}
+
+/* Emoji Hover */
+
+.floating span:hover{
+
+transform:scale(1.6);
+
+}
+
+/* Smooth Card Images Later */
+
+.card img{
+
+width:100%;
+
+border-radius:15px;
+
+transition:.5s;
+
+}
+
+.card:hover img{
+
+transform:scale(1.08);
+
+}
+/* ===========================
+   TravelVerse CSS Part 4
+=========================== */
+
+/* Beautiful Text Selection */
+::selection{
+background:#00c853;
+color:#fff;
+}
+
+/* Logo Animation */
+nav h1{
+animation:logoGlow 3s infinite alternate;
+}
+
+@keyframes logoGlow{
+from{
+text-shadow:0 0 10px #00c853;
+}
+to{
+text-shadow:0 0 25px #00d9ff;
+}
+}
+
+/* Fancy Underline */
+
+nav a{
+position:relative;
+}
+
+nav a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-5px;
+width:0;
+height:3px;
+background:#fff;
+transition:.4s;
+border-radius:5px;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/* Hero Text */
+
+.hero p{
+animation:fadeText 2s;
+}
+
+@keyframes fadeText{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+/* Search Glow */
+
+.search input:hover{
+box-shadow:0 0 20px cyan;
+}
+
+/* Floating Icons Rotation */
+
+.floating span:nth-child(odd){
+animation-duration:18s;
+}
+
+.floating span:nth-child(even){
+animation-duration:24s;
+}
+
+/* Card Shine */
+
+.card::after{
+content:"";
+position:absolute;
+top:0;
+left:-120%;
+width:70%;
+height:100%;
+background:rgba(255,255,255,.18);
+transform:skewX(-25deg);
+transition:.8s;
+}
+
+.card:hover::after{
+left:160%;
+}
+
+/* Buttons */
+
+.card button,
+.mainBtn,
+.cartButtons button,
+#newsletter button{
+font-size:16px;
+letter-spacing:.5px;
+}
+
+.card button:hover,
+.mainBtn:hover{
+filter:brightness(1.15);
+}
+
+/* Popup */
+
+.popupContent{
+border:4px solid #00c853;
+}
+
+/* Social */
+
+.socialIcons a:hover{
+box-shadow:0 0 18px #00d9ff;
+}
+
+/* Footer */
+
+footer{
+background:linear-gradient(90deg,#0066ff,#00c853,#ff3d3d);
+background-size:300% 300%;
+animation:footerMove 8s infinite alternate;
+}
+
+@keyframes footerMove{
+0%{
+background-position:left;
+}
+100%{
+background-position:right;
+}
+}
+
+/* Rocket */
+
+#topBtn{
+animation:bounceRocket 2s infinite;
+}
+
+@keyframes bounceRocket{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-8px);
+}
+}
+
+/* Loading Effect */
+
+body{
+animation:pageLoad 1s;
+}
+
+@keyframes pageLoad{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+/* Decorative Gradient Circles */
+
+body::before{
+box-shadow:0 0 80px rgba(0,255,255,.2);
+}
+
+body::after{
+box-shadow:0 0 80px rgba(255,255,255,.15);
+}
+
+/* Nice Headings */
+
+h1,h2{
+letter-spacing:1px;
+}
+
+/* Smooth Images */
+
+img{
+max-width:100%;
+display:block;
+}
+
+/* Footer Text */
+
+footer p{
+opacity:.95;
+}
+
+/* Dark Mode Extra */
+
+.dark{
+color:#fff;
+}
+
+.dark .popupContent{
+background:#222;
+color:#fff;
+}
+
+.dark #themeBtn{
+background:#00c853;
+color:#fff;
+}
+
+/* Small Screen */
+
+@media(max-width:500px){
+
+.hero h2{
+font-size:32px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+nav h1{
+font-size:22px;
+}
+
+.mainBtn{
+padding:12px 22px;
+}
+
+.card{
+padding:18px;
+}
+
+.title{
+font-size:26px;
+}
+
+}
+
+/* The End ❤️ */
