@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TravelVerse ✈️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Floating Travel Emojis -->
+<div class="floating">
+<span>✈️</span>
+<span>🧳</span>
+<span>🌍</span>
+<span>🥖</span>
+<span>🗼</span>
+<span>🌋</span>
+<span>🏔️</span>
+<span>🏖️</span>
+<span>🚂</span>
+<span>🚢</span>
+<span>🚁</span>
+<span>📸</span>
+</div>
+
+<!-- Navigation -->
+<nav>
+
+<h1>🌍 TravelVerse</h1>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#destinations">Destinations</a></li>
+
+<li><a href="#transport">Transport</a></li>
+
+<li><a href="#hotels">Hotels</a></li>
+
+<li><a href="#cart">🛒 Cart</a></li>
+
+</ul>
+
+<button id="themeBtn">🌙</button>
+
+</nav>
+
+<!-- Hero -->
+
+<section id="home" class="hero">
+
+<h2>Discover Your Dream Destination</h2>
+
+<p>
+Book flights, hotels, transport and attractions all in one place.
+</p>
+
+<button class="mainBtn">Explore Now</button>
+
+</section>
+
+<!-- Login / Signup -->
+
+<section class="loginPage">
+
+<div class="formBox">
+
+<div class="buttons">
+
+<button id="loginTab">Login</button>
+
+<button id="signupTab">Sign Up</button>
+
+</div>
+
+<!-- Login -->
+
+<div id="loginForm">
+
+<h2>Login</h2>
+
+<input type="text" placeholder="Phone Number or Email">
+
+<input type="password" placeholder="Password">
+
+<button>Login</button>
+
+</div>
+
+<!-- Signup -->
+
+<div id="signupForm">
+
+<h2>Create Account</h2>
+
+<input type="text" placeholder="Full Name">
+
+<input type="text" placeholder="Mobile Number">
+
+<input type="email" placeholder="Email Address">
+
+<input type="password" placeholder="Create Password">
+
+<input type="password" placeholder="Confirm Password">
+
+<button>Create Account</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Search -->
+
+<section class="search">
+
+<h2>Find Your Next Adventure</h2>
+
+<input
+type="text"
+id="search"
+placeholder="Search destinations...">
+
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations">
+
+<h1>🌎 Popular Destinations</h1>
+
+<div class="cards">
+
+<!-- Paris -->
+
+<div class="card">
+
+<h2>🇫🇷 Paris</h2>
+
+<p>🕒 Time: 16 hrs</p>
+
+<p>📍 Distance: 11,700 km</p>
+
+<p>🌤 Weather: 18°C</p>
+
+<p>💱 Euro (€)</p>
+
+<p>⭐ 4.9/5</p>
+
+<button>Select</button>
+
+</div>
+
+<!-- Bali -->
+
+<div class="card">
+
+<h2>🇮🇩 Bali</h2>
+
+<p>🕒 Time: 2 hrs</p>
+
+<p>📍 Distance: 980 km</p>
+
+<p>🌤 Weather: 30°C</p>
+
+<p>💱 Rupiah</p>
+
+<p>⭐ 4.8/5</p>
+
+<button>Select</button>
+
+</div>
+
+<!-- Japan -->
+
+<div class="card">
+
+<h2>🇯🇵 Tokyo</h2>
+
+<p>🕒 Time: 7 hrs</p>
+
+<p>📍 Distance: 5,800 km</p>
+
+<p>🌤 Weather: 23°C</p>
+
+<p>💱 Yen</p>
+
+<p>⭐ 5.0/5</p>
+
+<button>Select</button>
+
+</div>
+
+<!-- Switzerland -->
+
+<div class="card">
+
+<h2>🇨🇭 Switzerland</h2>
+
+<p>🕒 Time: 15 hrs</p>
+
+<p>📍 Distance: 11,100 km</p>
+
+<p>🌤 Weather: 12°C</p>
+
+<p>💱 Swiss Franc</p>
+
+<p>⭐ 4.9/5</p>
+
+<button>Select</button>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= TRANSPORT ================= -->
+
+<section id="transport">
+
+<h1 class="title">✈️ Choose Your Transport</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>✈️ Flight</h2>
+<p>Economy Class</p>
+<p>🕒 15 hrs</p>
+<p>💲650</p>
+<button class="addCart" data-name="Flight" data-price="650">Add To Cart</button>
+</div>
+
+<div class="card">
+<h2>🚄 Train</h2>
+<p>Comfort Class</p>
+<p>🕒 9 hrs</p>
+<p>💲180</p>
+<button class="addCart" data-name="Train" data-price="180">Add To Cart</button>
+</div>
+
+<div class="card">
+<h2>🚌 Bus</h2>
+<p>Luxury Coach</p>
+<p>🕒 12 hrs</p>
+<p>💲90</p>
+<button class="addCart" data-name="Bus" data-price="90">Add To Cart</button>
+</div>
+
+<div class="card">
+<h2>🚢 Cruise</h2>
+<p>Ocean View</p>
+<p>🕒 2 Days</p>
+<p>💲950</p>
+<button class="addCart" data-name="Cruise" data-price="950">Add To Cart</button>
+</div>
+
+<div class="card">
+<h2>🚗 Rental Car</h2>
+<p>Unlimited KM</p>
+<p>🕒 Flexible</p>
+<p>💲70 / day</p>
+<button class="addCart" data-name="Rental Car" data-price="70">Add To Cart</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= HOTELS ================= -->
+
+<section id="hotels">
+
+<h1 class="title">🏨 Hotels</h1>
+
+<select id="hotelSort">
+<option>Cheapest → Expensive</option>
+<option>Expensive → Cheapest</option>
+</select>
+
+<div class="cards">
+
+<div class="card">
+<h2>💚 Budget Stay</h2>
+<p>⭐⭐⭐</p>
+<p>Breakfast Included</p>
+<p>Free WiFi</p>
+<p>💲60 / Night</p>
+<button class="addCart" data-name="Budget Hotel" data-price="60">Book</button>
+</div>
+
+<div class="card">
+<h2>🌴 Beach Resort</h2>
+<p>⭐⭐⭐⭐</p>
+<p>Pool & Spa</p>
+<p>Ocean View</p>
+<p>💲180 / Night</p>
+<button class="addCart" data-name="Beach Resort" data-price="180">Book</button>
+</div>
+
+<div class="card">
+<h2>👑 Luxury Palace</h2>
+<p>⭐⭐⭐⭐⭐</p>
+<p>Private Pool</p>
+<p>All Inclusive</p>
+<p>💲420 / Night</p>
+<button class="addCart" data-name="Luxury Palace" data-price="420">Book</button>
+</div>
+
+<div class="card">
+<h2>🏔 Mountain Lodge</h2>
+<p>⭐⭐⭐⭐</p>
+<p>Mountain View</p>
+<p>Fireplace</p>
+<p>💲220 / Night</p>
+<button class="addCart" data-name="Mountain Lodge" data-price="220">Book</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ATTRACTIONS ================= -->
+
+<section id="attractions">
+
+<h1 class="title">🎡 Must-Visit Attractions</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>🗼 Eiffel Tower</h2>
+<p>Paris</p>
+<p>⏰ 2 Hours</p>
+<p>💲35</p>
+<button class="addCart" data-name="Eiffel Tower" data-price="35">Visit</button>
+</div>
+
+<div class="card">
+<h2>🌋 Mount Batur</h2>
+<p>Bali</p>
+<p>⏰ 5 Hours</p>
+<p>💲45</p>
+<button class="addCart" data-name="Mount Batur" data-price="45">Visit</button>
+</div>
+
+<div class="card">
+<h2>🌸 Mount Fuji</h2>
+<p>Japan</p>
+<p>⏰ 4 Hours</p>
+<p>💲55</p>
+<button class="addCart" data-name="Mount Fuji" data-price="55">Visit</button>
+</div>
+
+<div class="card">
+<h2>🏔 Swiss Alps Tour</h2>
+<p>Switzerland</p>
+<p>⏰ Full Day</p>
+<p>💲120</p>
+<button class="addCart" data-name="Swiss Alps Tour" data-price="120">Visit</button>
+</div>
+
+<div class="card">
+<h2>🏖 Beach Adventure</h2>
+<p>Maldives</p>
+<p>⏰ 6 Hours</p>
+<p>💲80</p>
+<button class="addCart" data-name="Beach Adventure" data-price="80">Visit</button>
+</div>
+
+<div class="card">
+<h2>🎢 Disneyland Tokyo</h2>
+<p>Japan</p>
+<p>⏰ Full Day</p>
+<p>💲95</p>
+<button class="addCart" data-name="Disneyland Tokyo" data-price="95">Visit</button>
+</div>
+
+</div>
+
+</section>
+  <!-- ================= CART ================= -->
+
+<section id="cart">
+
+<h1 class="title">🛒 Your Travel Cart</h1>
+
+<div class="cartBox">
+
+<h2>Selected Items</h2>
+
+<ul id="cartItems">
+<li>No items added yet.</li>
+</ul>
+
+<h3>Items Selected: <span id="itemCount">0</span></h3>
+
+<h2>Total Price: $<span id="totalPrice">0</span></h2>
+
+<div class="cartButtons">
+<button id="clearCart">🗑 Clear Cart</button>
+<button id="checkoutBtn">✅ Checkout</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="why">
+
+<h1 class="title">🌍 Why Choose TravelVerse?</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>💸 Best Prices</h2>
+<p>Affordable travel packages with amazing discounts.</p>
+</div>
+
+<div class="card">
+<h2>⭐ Trusted by Travelers</h2>
+<p>Thousands of happy travellers worldwide.</p>
+</div>
+
+<div class="card">
+<h2>🌎 100+ Destinations</h2>
+<p>From beaches to mountains, explore anywhere.</p>
+</div>
+
+<div class="card">
+<h2>📞 24/7 Support</h2>
+<p>Our team is always ready to help you.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= REVIEWS ================= -->
+
+<section id="reviews">
+
+<h1 class="title">⭐ Traveller Reviews</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>⭐⭐⭐⭐⭐</h2>
+<p>"Amazing booking experience! Everything worked perfectly."</p>
+<h4>- Emma 🇬🇧</h4>
+</div>
+
+<div class="card">
+<h2>⭐⭐⭐⭐⭐</h2>
+<p>"Loved the beautiful design and easy booking process."</p>
+<h4>- Daniel 🇦🇺</h4>
+</div>
+
+<div class="card">
+<h2>⭐⭐⭐⭐⭐</h2>
+<p>"The best travel website I've ever used!"</p>
+<h4>- Sophia 🇺🇸</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TRAVEL TIPS ================= -->
+
+<section id="tips">
+
+<h1 class="title">💡 Travel Tips</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>🎒 Pack Smart</h2>
+<p>Carry only essentials for a comfortable journey.</p>
+</div>
+
+<div class="card">
+<h2>📱 Keep Documents Safe</h2>
+<p>Store digital copies of passports and tickets.</p>
+</div>
+
+<div class="card">
+<h2>💵 Budget Wisely</h2>
+<p>Plan your spending before your trip begins.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section id="newsletter">
+
+<h1>📩 Join Our Newsletter</h1>
+
+<p>Receive travel deals, discounts and holiday inspiration!</p>
+
+<input type="email" placeholder="Enter your email">
+
+<button>Subscribe</button>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h1 class="title">📞 Contact Us</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>📧 Email</h2>
+<p>travelverse@email.com</p>
+</div>
+
+<div class="card">
+<h2>☎ Phone</h2>
+<p>+62 123 456 789</p>
+</div>
+
+<div class="card">
+<h2>📍 Office</h2>
+<p>Jakarta, Indonesia</p>
+</div>
+
+</div>
+
+</section>
+<!-- Next Parts -->
+
+<section id="transport"></section>
+
+<section id="hotels"></section>
+
+<section id="attractions"></section>
+
+<section id="cart"></section>
+<!-- ================= CHECKOUT POPUP ================= -->
+
+<div id="checkoutPopup" class="popup">
+
+    <div class="popupContent">
+
+        <h2>🎉 Booking Confirmed!</h2>
+
+        <p>
+            Thank you for choosing <strong>TravelVerse</strong>!
+            We hope you have an amazing adventure.
+        </p>
+
+        <button id="closePopup">Continue Exploring 🌍</button>
+
+    </div>
+
+</div>
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button id="topBtn" title="Back To Top">
+🚀
+</button>
+
+<!-- ================= SOCIAL MEDIA ================= -->
+
+<section class="social">
+
+<h2>Follow TravelVerse</h2>
+
+<div class="socialIcons">
+
+<a href="#">📘 Facebook</a>
+
+<a href="#">📸 Instagram</a>
+
+<a href="#">🎥 YouTube</a>
+
+<a href="#">🐦 X</a>
+
+<a href="#">🎵 TikTok</a>
+
+</div>
+
+</section>
+
+<!-- ================= FUN FACTS ================= -->
+
+<section class="facts">
+
+<h1 class="title">🌍 Fun Travel Facts</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>✈️ 195 Countries</h2>
+<p>Explore destinations from every corner of the world.</p>
+</div>
+
+<div class="card">
+<h2>🏖 Endless Beaches</h2>
+<p>Relax on beautiful tropical islands and coastlines.</p>
+</div>
+
+<div class="card">
+<h2>🏔 Epic Mountains</h2>
+<p>Visit breathtaking peaks and snowy adventures.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h1>🌍 TravelVerse ✈️</h1>
+
+<p>
+Travel • Explore • Dream
+</p>
+
+<p>
+Designed with ❤️ for travellers around the world.
+</p>
+
+<p>
+© 2026 TravelVerse. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
